@@ -1,0 +1,40 @@
+COMANDOS
+ls = mostra os diretorios
+git config --global user.name ""
+git config --global user.name + enter = verifica qm ta logado
+git config --global user.email 
+touch = cria arquivos linux
+touch .gitignore = cria um arquivo que ignora arquivos desnecessários
+- dentro da pasta gitignore, https://www.toptal.com/developers/gitignore (aspnet core) 
+git init
+git statusclear
+git add . 
+git commit -m ""
+git commit --amend -m "" = altera o commit
+
+git checkout -b dev = cria branch (-b nome)
+git checkout master = muda as branchs 
+git branch = mostra as branchs e a verde ta ativa
+git merge dev= junta a branch que vc esta com a que vc colocar o nome
+
+do repositorio: (uma linha de cada vez) 
+git remote add origin https://github.com/MaluAlmeida/Projeto1.git
+git branch -M main = troca o nome da branch pra main
+git push -u origin main
+
+- clonar o repositorio:
+(no git bash - sem baixar o zip)
+git config
+cd desktop 
+git clone linkdogithub
+cd nomedapasta
+- adicionamos uma pasta nova
+git satus
+git add . 
+git push
+
+OUTROS
+master = ainda qnd ta na maquina
+main = quando for pro git hub 
+- voce não pode trabalhar na master nem na main, vc cria uma outra (ex: dev)
+- o 1 commit (que sobe as pastas inicias) precisa ser na master, o resto pode ser na dev

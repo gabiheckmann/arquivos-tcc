@@ -1,0 +1,7 @@
+switch 16 portas
+roteador
+access point que suporte 30 conexões
+3 pcs básicos para o atendimento ao cliente
+3 pcs intermediários para a programação
+3 pcs avançados para marketing (corel draw, illustrator e etc)
+cabeamento
